@@ -1,5 +1,11 @@
 # ZapFast · iOS-style emoji for Windows
 
+[**Download Windows x64 · Portable ZIP (61.7 MB)**](https://github.com/Ahmedbasheer230/ZapFast-iOS-Emoji/releases/download/v0.22.2-emoji.1/ZapFast-0.22.2-Apple-Emoji-Win64.zip) · [Release notes and SHA-256](https://github.com/Ahmedbasheer230/ZapFast-iOS-Emoji/releases/tag/v0.22.2-emoji.1)
+
+The portable download includes the custom emoji artwork and is based on **ZapFast 0.22.2**. The source on `main` tracks **0.23.0**. For the ready-to-run app, choose the portable ZIP above.
+
+Close ZapFast, extract the entire archive into a separate folder, and open `zapfast.exe`. Keep `zapfast-portable.txt` beside it. The modified executable is unsigned and has not been tested on Windows. Keep your original installation for rollback.
+
 This fork of [ZapFast](https://github.com/crmne/zapfast) lets you bundle a compatible color emoji font at build time. The setting affects only the desktop client. WhatsApp messages remain standard Unicode text.
 
 ![Example with a custom font](Emoji-Preview.png)
