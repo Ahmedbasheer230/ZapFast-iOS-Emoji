@@ -1,10 +1,12 @@
 # ZapFast · iOS-style emoji for Windows
 
-[**Download Windows x64 · Portable ZIP (61.7 MB)**](https://github.com/Ahmedbasheer230/ZapFast-iOS-Emoji/releases/download/v0.22.2-emoji.1/ZapFast-0.22.2-Apple-Emoji-Win64.zip) · [Release notes and SHA-256](https://github.com/Ahmedbasheer230/ZapFast-iOS-Emoji/releases/tag/v0.22.2-emoji.1)
+[**Download Windows x64 · 0.23.0 · Portable ZIP (63.1 MB)**](https://github.com/Ahmedbasheer230/ZapFast-iOS-Emoji/releases/download/v0.23.0-emoji.1/ZapFast-0.23.0-Apple-Emoji-Win64.zip) · [Release notes and SHA-256](https://github.com/Ahmedbasheer230/ZapFast-iOS-Emoji/releases/tag/v0.23.0-emoji.1)
 
-The portable download includes the custom emoji artwork and is based on **ZapFast 0.22.2**. The source on `main` tracks **0.23.0**. For the ready-to-run app, choose the portable ZIP above.
+This portable edition of **ZapFast 0.23.0** includes the custom emoji artwork. Quit ZapFast from the system tray, extract the entire archive into a separate folder and open `zapfast.exe`. Keep `zapfast-portable.txt` beside it and point your shortcuts to the new copy. The modified executable is unsigned. Font and file checks passed on Linux. Windows runtime testing is pending. Keep your previous installation for rollback.
 
-Close ZapFast, extract the entire archive into a separate folder, and open `zapfast.exe`. Keep `zapfast-portable.txt` beside it. The modified executable is unsigned and has not been tested on Windows. Keep your original installation for rollback.
+**Keeping the emoji style after updates**
+
+The official in-app updater replaces the customized executable. If the emoji revert, install the Windows ZIP from [this fork’s latest release](https://github.com/Ahmedbasheer230/ZapFast-iOS-Emoji/releases/latest). Under **Settings → System**, you can switch off **Download updates automatically** and leave **Check for updates** on. Review security updates promptly.
 
 This fork of [ZapFast](https://github.com/crmne/zapfast) lets you bundle a compatible color emoji font at build time. The setting affects only the desktop client. WhatsApp messages remain standard Unicode text.
 
