@@ -2,6 +2,14 @@
 //! Windows executables.
 
 fn main() {
+    let custom = std::path::Path::new("assets/fonts/ChatEmoji.ttf");
+    println!("cargo:rerun-if-changed=assets/fonts");
+    let font = if custom.is_file() {
+        "ChatEmoji.ttf"
+    } else {
+        "NotoColorEmoji.ttf"
+    };
+    println!("cargo:rustc-env=ZAPFAST_EMOJI_FONT=../assets/fonts/{font}");
     fastframe_i18n::build::compile_catalogs("assets/i18n");
 
     #[cfg(windows)]
