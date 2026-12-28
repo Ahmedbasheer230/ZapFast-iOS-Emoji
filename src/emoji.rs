@@ -1,8 +1,4 @@
-//! Colour emoji in the platform's own style, from fastframe-emoji: Apple
-//! Color Emoji on macOS, Segoe UI Emoji on Windows, the desktop's emoji font
-//! on Linux, and the bundled Noto Color Emoji for whatever they lack (the
-//! country flags Segoe UI Emoji has none of, or a desktop without an emoji
-//! font).
+//! Use an optional local colour emoji font with a bundled Noto default.
 //!
 //! Layout replaces each emoji sequence with a transparent placeholder, and
 //! its picture is painted over it. New pictures are drawn on a worker
@@ -15,8 +11,8 @@ use egui::{Pos2, Rect, TextFormat};
 
 pub use fastframe_emoji::{PLACEHOLDER, only_emoji};
 
-/// Noto Color Emoji, behind the platform's font.
-const BUNDLED: &[u8] = include_bytes!("../assets/fonts/NotoColorEmoji.ttf");
+/// Personal emoji artwork with bundled fallback glyphs.
+const BUNDLED: &[u8] = include_bytes!(env!("ZAPFAST_EMOJI_FONT"));
 
 /// The newest emoji version the bundled font draws in full (Noto Color
 /// Emoji 2.057 has Emoji 18.0). Raise it with the font: a test checks that
@@ -46,6 +42,7 @@ fn setup() {
     static ONCE: std::sync::Once = std::sync::Once::new();
     ONCE.call_once(|| {
         fastframe_emoji::EmojiSetup::default()
+            .system(false)
             .bundled(BUNDLED)
             .synchronous(cfg!(any(test, feature = "demo")))
             .install();
